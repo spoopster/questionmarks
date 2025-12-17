@@ -1,0 +1,13 @@
+<players nameimageroot="gfx/ui/player_portraits/" portraitroot="gfx/ui/player_portraits/" root="gfx/characters/">
+	<!-- NORMALS -->
+
+	<player birthright="There might be more options" name="Random?"
+		nameimage="name_random.png" portrait="portrait_random.png" skin="character_random.png"
+		skinColor="3"
+		modcostume="200"
+
+		heartcontainers="4" redhearts="4"
+
+		hidden="true"
+	/>
+</players>
